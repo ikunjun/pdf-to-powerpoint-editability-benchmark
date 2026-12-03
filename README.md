@@ -28,3 +28,7 @@ In WPS Presentation, we changed the stock value for Folders on slide 2 from 42 t
 [Download the saved copy](table-edited-in-wps.pptx) · [Watch the Mandarin short](https://www.youtube.com/shorts/KjhVuVIT2_I)
 
 [Step-by-step guide to checking editable PowerPoint objects](check-editable-powerpoint-objects.md)
+
+## Classroom example
+
+[Download the paper bridge lesson exercise](https://github.com/ikunjun/pdf-to-powerpoint-editability-benchmark/releases/tag/classroom-v1.0.0) for a two-slide classroom handoff. Open slide 2 in WPS Presentation and change the native table cell from 8 to 10 minutes. The original PDF, both PPTX files and WPS screenshots are included.

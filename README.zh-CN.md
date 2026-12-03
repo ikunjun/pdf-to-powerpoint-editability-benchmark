@@ -36,3 +36,7 @@ python inspect_pptx.py pdf-to-powerpoint-benchmark-slidefrompdf.pptx
 在 WPS 演示里打开 SlideFromPDF 样例的第 2 页，把 Folders 这一行的库存从 42 改为 57。另存后关闭并重新打开，57 仍在对应的单元格里，其他表格值保持原样。你可以下载修改前后的两份文件，检查同一个单元格。 [修改后的 PPTX](table-edited-in-wps.pptx) · [43 秒中文演示](https://www.youtube.com/shorts/KjhVuVIT2_I)
 
 [在 WPS 演示里改一格表格数字的操作教程](edit-pdf-table-in-wps.zh-CN.md)
+
+## 教师课件复现包
+
+[下载纸桥实验课件样例](https://github.com/ikunjun/pdf-to-powerpoint-editability-benchmark/releases/tag/classroom-v1.0.0)。在 WPS 演示里打开第 2 页，把活动时间表里 Build and test 的 8 分钟改成 10 分钟，再保存并重新打开。压缩包包含原 PDF、转换后的 PPTX、改后文件和截图。
