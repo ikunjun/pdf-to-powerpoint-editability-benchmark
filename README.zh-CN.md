@@ -30,3 +30,7 @@ python inspect_pptx.py pdf-to-powerpoint-benchmark-slidefrompdf.pptx
 ```
 
 脚本会逐页报告文字形状、表格、图表和图片，以及样本里的短句和数字是否出现在预期对象中。改完能否重开、有没有跑版，仍需用演示软件检查。 [检查脚本](inspect_pptx.py) · [公开视频](https://www.youtube.com/watch?v=LP7gBWh9F8g&hl=zh-CN)
+
+## 表格改字示例
+
+在 WPS 演示里打开 SlideFromPDF 样例的第 2 页，把 Folders 这一行的库存从 42 改为 57。另存后关闭并重新打开，57 仍在对应的单元格里，其他表格值保持原样。你可以下载修改前后的两份文件，检查同一个单元格。 [修改后的 PPTX](table-edited-in-wps.pptx) · [43 秒中文演示](https://www.youtube.com/shorts/KjhVuVIT2_I)

@@ -20,3 +20,9 @@ The bundled [SlideFromPDF output](pdf-to-powerpoint-benchmark-slidefrompdf.pptx)
 The XML checks count object types and look for test phrases. Use a presentation editor to judge visual fidelity and verify that a specific edit is possible.
 
 [Read the full methodology and WPS Presentation results on SlideFromPDF.](https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test)
+
+## Saved table edit
+
+In WPS Presentation, we changed the stock value for Folders on slide 2 from 42 to 57, saved a separate PPTX, closed it, and reopened it. The new value persisted in the native table; the other cells kept their values.
+
+[Download the saved copy](table-edited-in-wps.pptx) · [Watch the Mandarin short](https://www.youtube.com/shorts/KjhVuVIT2_I)
