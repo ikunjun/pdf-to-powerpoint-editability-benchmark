@@ -26,3 +26,5 @@ The XML checks count object types and look for test phrases. Use a presentation 
 In WPS Presentation, we changed the stock value for Folders on slide 2 from 42 to 57, saved a separate PPTX, closed it, and reopened it. The new value persisted in the native table; the other cells kept their values.
 
 [Download the saved copy](table-edited-in-wps.pptx) · [Watch the Mandarin short](https://www.youtube.com/shorts/KjhVuVIT2_I)
+
+[Step-by-step guide to checking editable PowerPoint objects](check-editable-powerpoint-objects.md)
