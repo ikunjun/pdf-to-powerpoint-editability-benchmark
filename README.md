@@ -1,5 +1,7 @@
 # PDF-to-PowerPoint editability benchmark
 
+[简体中文复测指南](README.zh-CN.md)
+
 This test uses one four-page synthetic PDF. Each page tests a different part of a deck: selectable text, a table, chart labels and values, or a raster image containing text. We build SlideFromPDF, one of the three tools in the recorded comparison.
 
 ## Repeat the test
