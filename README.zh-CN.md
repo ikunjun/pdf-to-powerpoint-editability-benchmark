@@ -19,7 +19,7 @@
 
 2026 年 12 月 3 日，我们用 SlideFromPDF 公测版、Smallpdf Basic 和 iLovePDF 标准模式转换同一份 PDF。三款都得到了四页。第一页的改字操作都通过了 WPS 演示保存和重开检查。三个结果都含原生表格，图表数字都是文字对象，均没有可改数据系列的原生图表。
 
-第 4 页的输入只含一张图片。Smallpdf 和 iLovePDF 在这次测试中恢复了可编辑文字，SlideFromPDF 保留了原图。这组结果只覆盖一份自制样本和上述模式。遇到低清扫描、复杂图形或特殊字体时，可以先用自己有权处理的文件做同样检查。 [完整实测记录](https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test)
+第 4 页的输入只含一张图片。Smallpdf 和 iLovePDF 在这次测试中恢复了可编辑文字，SlideFromPDF 保留了原图。这组结果只覆盖一份自制样本和上述模式。遇到低清扫描、复杂图形或特殊字体时，可以先用自己有权处理的文件做同样检查。 [官网中文版与完整对比表](https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test/zh-cn)
 
 ## 用脚本检查返回文件中的对象
 
