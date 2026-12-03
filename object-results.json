@@ -1,0 +1,137 @@
+[
+  {
+    "file": "slidefrompdf-output.pptx",
+    "slides": [
+      {
+        "slide": 1,
+        "text_shapes": 1,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "editable_sentence": true
+        }
+      },
+      {
+        "slide": 2,
+        "text_shapes": 1,
+        "native_tables": 1,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "stock_42_in_native_table": true
+        }
+      },
+      {
+        "slide": 3,
+        "text_shapes": 4,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "chart_values_as_text": true
+        }
+      },
+      {
+        "slide": 4,
+        "text_shapes": 0,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 1,
+        "benchmark_checks": {
+          "image_page_sentence_as_text": false
+        }
+      }
+    ]
+  },
+  {
+    "file": "smallpdf-output.pptx",
+    "slides": [
+      {
+        "slide": 1,
+        "text_shapes": 4,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "editable_sentence": true
+        }
+      },
+      {
+        "slide": 2,
+        "text_shapes": 2,
+        "native_tables": 1,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "stock_42_in_native_table": true
+        }
+      },
+      {
+        "slide": 3,
+        "text_shapes": 6,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "chart_values_as_text": true
+        }
+      },
+      {
+        "slide": 4,
+        "text_shapes": 3,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "image_page_sentence_as_text": true
+        }
+      }
+    ]
+  },
+  {
+    "file": "ilovepdf-output.pptx",
+    "slides": [
+      {
+        "slide": 1,
+        "text_shapes": 4,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "editable_sentence": true
+        }
+      },
+      {
+        "slide": 2,
+        "text_shapes": 2,
+        "native_tables": 1,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "stock_42_in_native_table": true
+        }
+      },
+      {
+        "slide": 3,
+        "text_shapes": 6,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "chart_values_as_text": true
+        }
+      },
+      {
+        "slide": 4,
+        "text_shapes": 3,
+        "native_tables": 0,
+        "native_charts": 0,
+        "pictures": 0,
+        "benchmark_checks": {
+          "image_page_sentence_as_text": true
+        }
+      }
+    ]
+  }
+]
